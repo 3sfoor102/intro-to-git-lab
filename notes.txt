@@ -1,0 +1,18 @@
+GITHUB LAB
+
+1. Does creating the repository in GitHub create the repo on your computer?
+
+ANSWER: No, we have to clone it
+
+
+
+2. What does cloning do?
+
+ANSWER: Takes the repo from cloud to local computer
+
+
+
+3. Once you've cloned the repo, how do you open it in VS Code?
+
+
+ANSWER: code .
